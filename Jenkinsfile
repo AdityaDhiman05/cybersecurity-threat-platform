@@ -15,8 +15,8 @@ pipeline {
 
     environment {
         AWS_REGION     = 'ap-south-1'
-        AWS_ACCOUNT_ID = '279391565053'
-        S3_BUCKET      = 'threat-platform-artifacts-279391565053'
+        AWS_ACCOUNT_ID = '907768620730'
+        S3_BUCKET      = 'threat-platform-artifacts-907768620730'
         ECS_CLUSTER    = 'threat-platform-cluster'
         ECS_SERVICE    = 'threat-platform'
         PLATFORM       = 'linux/arm64'
